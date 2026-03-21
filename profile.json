@@ -1,0 +1,12 @@
+{
+  "name": "teeqp13-ops",
+  "bio": "صفحتي التعريفية",
+  "email": "your@email.com",
+  "links": {
+    "website": "https://example.com",
+    "twitter": "https://twitter.com/",
+    "instagram": "https://instagram.com/",
+    "youtube": "https://youtube.com/"
+  },
+  "version": "1.0"
+}
